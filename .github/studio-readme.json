@@ -1,0 +1,10 @@
+{
+  "title": "trend",
+  "description": "Logo and bot image assets for trend.",
+  "logo": "assets/images/logo.png",
+  "navigation": {
+    "Overview": "#overview",
+    "Support": "#support"
+  },
+  "badges": []
+}
